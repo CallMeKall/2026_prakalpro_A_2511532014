@@ -1,8 +1,8 @@
-n = int(input())
+n = int(input("Jumlah setoran: "))
 setoran = {}
 
 for _ in range(n):
-    bagian = input().split()
+    bagian = input("Setoran (nama nominal): ").split()
     nama = bagian[0]
     nominal = int(bagian[1])
 

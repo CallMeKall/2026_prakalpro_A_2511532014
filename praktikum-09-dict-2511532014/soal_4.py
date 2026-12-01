@@ -1,6 +1,6 @@
-daftar_kelas = input().split() 
+daftar_kelas = input("Daftar kelas: ").split() 
 kelas = set(daftar_kelas)
-pengumpul = set(input().split())
+pengumpul = set(input("Daftar pengumpul: ").split())
 
 mengumpulkan = len(pengumpul)
 set_belum = kelas - pengumpul
